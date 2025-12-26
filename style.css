@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background:#eef3ff; margin:0; }
+header { background:#1a4fff; color:white; padding:20px; text-align:center; font-size:26px; font-weight:bold; }
+.container { width:90%; max-width:1100px; margin:30px auto; background:white; padding:25px; border-radius:12px; box-shadow:0 0 12px rgba(0,0,0,0.1);}
+h2 { color:#1a4fff; }
+input { width:100%; padding:10px; margin:8px 0; border:1px solid #ccc; border-radius:6px; }
+button { padding:12px 20px; background:#1a4fff; border:none; color:white; border-radius:6px; cursor:pointer; font-size:16px; }
+button:hover { background:#0036c7; }
+.flex { display:flex; gap:20px; }
+.card { background:#f8faff; padding:20px; border-radius:10px; border:1px solid #dbe3ff; flex:1; }
+#previewImg { width:150px; border-radius:8px; margin-top:10px; }
+#marksheetPreview { width:100%; border:1px solid #ccc; margin-top:20px; }

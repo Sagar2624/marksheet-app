@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ruchika International School – Marksheet Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>Ruchika International School – Marksheet Generator</header>
+
+  <div class="container">
+    <h2>Step 1: Enter Student Details</h2>
+
+    <div class="flex">
+      <div class="card">
+        <label>Student Name</label>
+        <input type="text" id="name" />
+
+        <label>Class</label>
+        <input type="text" id="class" />
+
+        <label>Roll No</label>
+        <input type="text" id="roll" />
+
+        <label>Upload Student Photo</label>
+        <input type="file" id="photo" accept="image/*" />
+        <img id="previewImg" />
+      </div>
+
+      <div class="card">
+        <h3>Enter Marks (CBSE Style)</h3>
+        <label>English</label><input type="number" id="m1" />
+        <label>Maths</label><input type="number" id="m2" />
+        <label>Science</label><input type="number" id="m3" />
+        <label>Social Studies</label><input type="number" id="m4" />
+        <label>Hindi</label><input type="number" id="m5" />
+      </div>
+    </div>
+
+    <button onclick="saveData()">Save Student Data</button>
+
+    <hr /><h2>Step 2: Search Student</h2>
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Enter student name..."
+      oninput="searchStudent()"
+    />
+    <div id="results"></div>
+
+    <hr /><h2>Step 3: Generate Marksheet</h2>
+    <button onclick="generatePDF()">Generate CBSE Marksheet (PDF)</button>
+    <canvas id="marksheetPreview"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
